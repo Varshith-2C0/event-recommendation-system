@@ -1,0 +1,11 @@
+event_id,title,description,tags,date,location
+1,Intro to Data Science,A hands-on workshop introducing data science basics,"data science;workshop;python",2025-10-05,Online
+2,Career Fair 2025,Meet recruiters from top tech companies,"career fair;jobs;networking",2025-11-12,Mumbai
+3,AI Ethics Panel,Panel discussion on ethics in AI and responsible use,"ai;panel;ethics",2025-09-20,Bengaluru
+4,Deep Learning Bootcamp,Intensive hands-on deep learning with PyTorch/TensorFlow,"deep learning;workshop;tensorflow",2025-12-01,Chennai
+5,Startup Pitch Night,Local startups pitch to investors and mentors,"startups;pitch;networking",2025-08-18,Hyderabad
+6,Web Dev Meetup,Frontend & backend web development best practices,"web development;javascript;workshop",2025-11-03,Bengaluru
+7,Cloud Careers Webinar,How to prepare for cloud engineering roles,"cloud;webinar;aws",2025-10-20,Online
+8,Product Management Panel,Product leaders discuss go-to-market strategies,"product;panel;careers",2025-09-30,Mumbai
+9,Data Visualization Workshop,Hands-on visualization with matplotlib & tableau,"data viz;workshop;tableau",2025-11-25,Pune
+10,NLP Seminar,Seminar on modern NLP techniques and transformers,"nlp;seminar;transformers",2025-12-10,Bengaluru

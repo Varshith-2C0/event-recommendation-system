@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+numpy
+sentence-transformers
+matplotlib
+jupyter
+notebook
+ipykernel
+joblib
